@@ -232,6 +232,8 @@
       window.EJS_pathtodata = EJS_CDN;      // must be the full URL when loading from the CDN
       window.EJS_color = "#c8553d";
       window.EJS_backgroundColor = "#1d1b18";
+      // Safari caps pages at 30 frames a second in Low Power Mode. With VSync on, that makes games run at half speed.
+      window.EJS_defaultOptions = { vsync: "disabled" };
       window.EJS_Buttons = { exitEmulation: false };   // its Exit button also deletes saves
 
       const script = document.createElement("script");
